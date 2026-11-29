@@ -26,6 +26,7 @@ gets a new version.
 | English → Russian (`en-ru`) | 1 | `en-ru-1` | [`en-ru-1.kiadict`](https://github.com/beprogressive/knowitall-packs/releases/download/en-ru-1/en-ru-1.kiadict) | 527 KB | `cc3ded860eaa250aac76e7e42fbb2b211ff7a16e5a8f1865aee57b5282d2c9de` |
 | Polish → Russian (`pl-ru`) | 1 | `pl-ru-1` | [`pl-ru-1.kiadict`](https://github.com/beprogressive/knowitall-packs/releases/download/pl-ru-1/pl-ru-1.kiadict) | 103 KB | `656c938a80b4ee40ab9d99f6e04bf8cfd781d132a1f22a7cac0586a46c939402` |
 | German → Russian (`de-ru`) | 1 | `de-ru-1` | [`de-ru-1.kiadict`](https://github.com/beprogressive/knowitall-packs/releases/download/de-ru-1/de-ru-1.kiadict) | 253 KB | `d6e5370824e435b88f0a110127a91a707b08589180fc8aa891780b034995660f` |
+| Spanish → Russian (`es-ru`) | 1 | `es-ru-1` | [`es-ru-1.kiadict`](https://github.com/beprogressive/knowitall-packs/releases/download/es-ru-1/es-ru-1.kiadict) | 266 KB | `90f4e5839575c60c6c6063bc5feca89277de26deb881653e6193e15870e4dc4a` |
 
 Each dictionary version is one release, tagged `<source>-<target>-<version>`, published the
 same way as the packs.
@@ -131,6 +132,23 @@ License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
   - Authors: German Wiktionary contributors; extracted with Wiktextract by Tatu Ylonen and published by kaikki.org
   - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
   - Changes: Only the translations into Russian of the lemmas of the German language pack, from the translation tables of their own German entries without proper names, abbreviations and phrases, lowercased (words that differ only in their capital letters share an entry), grouped by part of speech and by sense in the order of the tables; glosses, notes, transliterations and grammatical tags left out, stress marks, markup, affixes and parsing artifacts removed, repeated translations and meanings merged. Adjectives, nominalized adjectives and degrees that the pack files under another word are added to its entry (Deutscher → deutsch, mehr → viel). A word without translations of its own takes those of another spelling or form that its entry lists (Jacht → Yacht, gerne → gern).
+
+### Spanish → Russian dictionary, version 1
+
+License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+
+- **Spanish Wiktionary (kaikki.org extract of 2026-11-02)** — https://kaikki.org/eswiktionary/
+  - Authors: Spanish Wiktionary contributors; extracted with Wiktextract by Tatu Ylonen and published by kaikki.org
+  - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  - Changes: Only the translations into Russian of the lemmas of the Spanish language pack, from the translation tables of their own Spanish entries without proper names, abbreviations, phrases and entries of inflected forms, grouped by part of speech and by sense in the order of the tables; a translation listed for no sense goes to the part of speech that other dictionaries of the same build give it. Glosses, transliterations and grammatical tags left out, Latin letters typed for Cyrillic ones replaced, stress marks, markup, affixes and parsing artifacts removed, repeated translations and meanings merged. Words that the pack files under another lemma are added to its entry when the Wiktionary links them as forms, participles, pronominal verbs, accent variants or synonyms of it (tercera → tercero, torcido → torcer, negarse → negar, quizás → quizá).
+- **English Wiktionary (kaikki.org extract of 2026-10-30)** — https://kaikki.org/dictionary/Spanish/
+  - Authors: English Wiktionary contributors; extracted with Wiktextract by Tatu Ylonen and published by kaikki.org
+  - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  - Changes: For the lemmas of the Spanish language pack that the Spanish Wiktionary does not translate into Russian: the first single English word of each gloss of the senses of their own Spanish entries, without obsolete and archaic senses and entries of inflected forms and other spellings, translated by the meaning of the same part of speech in the English → Russian dictionary that shares a translation with the other single words of the same gloss, else by its first meaning (hacer, "to do, to make" → делать; hombre, "man" → мужчина).
+- **English Wiktionary (kaikki.org extract of 2026-10-30)** — https://kaikki.org/dictionary/English/
+  - Authors: English Wiktionary contributors; extracted with Wiktextract by Tatu Ylonen and published by kaikki.org
+  - License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+  - Changes: Only the translations into Russian of the lemmas of the English language pack, from the translation tables of their own entries, grouped by part of speech and by table (one meaning each) in page order; glosses, transliterations, grammatical tags and the names of letters left out, cells split into their translations, stress marks, markup, affixes and parsing artifacts removed, repeated translations and meanings merged. A word without translations of its own takes those of a current spelling variant (colour → color), never of an abbreviation or an obsolete form. A word with neither takes those of its capitalized headword (english → English; of a single letter only the pronoun, i → I); a word with its own but no adjective takes only the adjective of its capitalized headword (afghan → Afghan). Names, abbreviations, initialisms, acronyms and contractions of a capitalized headword are never taken.
 
 ## License
 
